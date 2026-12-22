@@ -1,0 +1,64 @@
+[project]
+name = "learn-pytorch-ml"
+version = "0.1.0"
+description = "A hands-on course from tensors to PyTorch to training your own models, with automatically checked exercises."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "developer1010x" }]
+requires-python = ">=3.11"
+dependencies = [
+    "torch>=2.6",
+    "numpy>=1.26",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "ruff>=0.5",
+    "nbformat>=5.10",
+]
+# Only needed to open the notebooks in a browser.
+notebook = ["jupyterlab>=4"]
+# Only needed for the capstone on your own photos.
+vision = [
+    "torchvision>=0.21",
+    "pillow>=10",
+]
+# Only needed for the optional chapter 16.
+keras = ["tensorflow>=2.18"]
+
+[project.scripts]
+learn = "learn.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/learn"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = ["*.ipynb"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+# Lessons are read top to bottom, so imports sit next to the text that needs them.
+"chapters/*/lesson.py" = ["E402"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+# Linux (CI) gets CPU-only torch wheels: no multi-GB CUDA libraries.
+# macOS keeps the default PyPI wheel, which includes the MPS backend.
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux'" }]
+torchvision = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux'" }]

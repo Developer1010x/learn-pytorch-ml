@@ -1,0 +1,48 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  course:
+    name: lint, generated pages, lessons, exercises
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          python-version: "3.12"
+          enable-cache: true
+      - name: Install (CPU-only torch via uv index)
+        run: uv sync --frozen --group vision
+      - name: Lint
+        run: |
+          uv run --frozen --group vision ruff check .
+          uv run --frozen --group vision ruff format --check .
+      - name: Notebooks and pages match lesson.py
+        run: uv run --frozen --group vision learn build --check
+      - name: Run every lesson, check every solution and every starter
+        run: uv run --frozen --group vision pytest -q
+
+  keras:
+    name: optional Keras chapter
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    needs: course
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          python-version: "3.12"
+          enable-cache: true
+      - run: uv sync --frozen --group keras
+      - run: uv run --frozen --group keras pytest -q -k 16_keras

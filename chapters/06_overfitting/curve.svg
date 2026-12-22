@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 335" width="680" height="335" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Training error keeps falling while validation error falls and then rises">
+<title>Training error keeps falling while validation error falls and then rises</title>
+<rect width="680" height="335" fill="white"/>
+<line x1="80" y1="280" x2="520" y2="280" stroke="#e5e7eb" stroke-width="1"/>
+<text x="70" y="285" font-size="13" fill="#6b7280" text-anchor="end">0</text>
+<line x1="80" y1="214" x2="520" y2="214" stroke="#e5e7eb" stroke-width="1"/>
+<text x="70" y="219" font-size="13" fill="#6b7280" text-anchor="end">0.2</text>
+<line x1="80" y1="148" x2="520" y2="148" stroke="#e5e7eb" stroke-width="1"/>
+<text x="70" y="153" font-size="13" fill="#6b7280" text-anchor="end">0.4</text>
+<line x1="80" y1="82" x2="520" y2="82" stroke="#e5e7eb" stroke-width="1"/>
+<text x="70" y="87" font-size="13" fill="#6b7280" text-anchor="end">0.6</text>
+<text x="80" y="300" font-size="13" fill="#6b7280" text-anchor="middle">0</text>
+<text x="120" y="300" font-size="13" fill="#6b7280" text-anchor="middle">1</text>
+<text x="200" y="300" font-size="13" fill="#6b7280" text-anchor="middle">3</text>
+<text x="280" y="300" font-size="13" fill="#6b7280" text-anchor="middle">5</text>
+<text x="400" y="300" font-size="13" fill="#6b7280" text-anchor="middle">8</text>
+<text x="520" y="300" font-size="13" fill="#6b7280" text-anchor="middle">11</text>
+<line x1="80" y1="280" x2="520" y2="280" stroke="#1f2937" stroke-width="1.5"/>
+<polyline points="80.0,65.2 120.0,153.9 200.0,259.5 280.0,262.5 400.0,264.8 520.0,278.4" fill="none" stroke="#1d4ed8" stroke-width="2.5"/>
+<polyline points="80.0,58.2 120.0,183.6 200.0,241.4 280.0,237.8 400.0,236.8 520.0,179.4" fill="none" stroke="#c2410c" stroke-width="2.5"/>
+<circle cx="80.0" cy="65.2" r="5" fill="#1d4ed8"/>
+<circle cx="120.0" cy="153.9" r="5" fill="#1d4ed8"/>
+<circle cx="200.0" cy="259.5" r="5" fill="#1d4ed8"/>
+<circle cx="280.0" cy="262.5" r="5" fill="#1d4ed8"/>
+<circle cx="400.0" cy="264.8" r="5" fill="#1d4ed8"/>
+<circle cx="520.0" cy="278.4" r="5" fill="#1d4ed8"/>
+<circle cx="80.0" cy="58.2" r="5" fill="#c2410c"/>
+<circle cx="120.0" cy="183.6" r="5" fill="#c2410c"/>
+<circle cx="200.0" cy="241.4" r="5" fill="#c2410c"/>
+<circle cx="280.0" cy="237.8" r="5" fill="#c2410c"/>
+<circle cx="400.0" cy="236.8" r="5" fill="#c2410c"/>
+<circle cx="520.0" cy="179.4" r="5" fill="#c2410c"/>
+<text x="530" y="184.35" font-size="14" fill="#c2410c" text-anchor="start" font-weight="bold">validation error</text>
+<text x="530" y="283.35" font-size="14" fill="#1d4ed8" text-anchor="start" font-weight="bold">training error</text>
+<text x="300" y="325" font-size="14" fill="#1f2937" text-anchor="middle">degree of the polynomial (how flexible the model is)</text>
+<text x="80" y="30" font-size="14" fill="#1f2937" text-anchor="start">mean squared error</text>
+</svg>

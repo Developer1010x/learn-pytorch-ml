@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 285" width="750" height="285" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="The query is compared with each key, softmax gives weights, and the values are mixed">
+<title>The query is compared with each key, softmax gives weights, and the values are mixed</title>
+<rect width="750" height="285" fill="white"/>
+<rect x="20" y="120" width="110" height="50" fill="#ffedd5" stroke="#1f2937" stroke-width="1"/>
+<text x="75" y="142" font-size="15" fill="#1f2937" text-anchor="middle">query</text>
+<text x="75" y="160" font-size="12" fill="#6b7280" text-anchor="middle">what I look for</text>
+<text x="285" y="28" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1. compare</text>
+<text x="415" y="28" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2. softmax</text>
+<text x="555" y="28" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">3. weighted mean</text>
+<rect x="640" y="120" width="90" height="50" fill="#ffedd5" stroke="#1f2937" stroke-width="1"/>
+<text x="685" y="150" font-size="15" fill="#1f2937" text-anchor="middle">output</text>
+<line x1="130" y1="145" x2="188" y2="75" stroke="#6b7280" stroke-width="1.5"/><polygon points="188.0,75.0 185.5,85.9 177.8,79.5" fill="#6b7280"/>
+<rect x="190" y="50" width="70" height="50" fill="#dbeafe" stroke="#1f2937" stroke-width="1"/>
+<text x="225" y="80" font-size="15" fill="#1f2937" text-anchor="middle">key 1</text>
+<text x="300" y="80" font-size="14" fill="#1f2937" text-anchor="middle">score 2</text>
+<line x1="335" y1="75" x2="368" y2="75" stroke="#6b7280" stroke-width="1.5"/><polygon points="368.0,75.0 358.0,80.0 358.0,70.0" fill="#6b7280"/>
+<rect x="372" y="63" width="90" height="24" fill="#e5e7eb" stroke="#e5e7eb" stroke-width="1"/>
+<rect x="372" y="63" width="75.9415" height="24" fill="#c2410c" stroke="#c2410c" stroke-width="1"/>
+<text x="417" y="102" font-size="13" fill="#1f2937" text-anchor="middle">0.84</text>
+<text x="484" y="80" font-size="16" fill="#1f2937" text-anchor="middle">x</text>
+<rect x="505" y="50" width="80" height="50" fill="#dbeafe" stroke="#1f2937" stroke-width="1"/>
+<text x="545" y="80" font-size="15" fill="#1f2937" text-anchor="middle">value 1</text>
+<line x1="585" y1="75" x2="638" y2="145" stroke="#6b7280" stroke-width="1.5"/><polygon points="638.0,145.0 628.0,140.0 635.9,134.0" fill="#6b7280"/>
+<line x1="130" y1="145" x2="188" y2="150" stroke="#6b7280" stroke-width="1.5"/><polygon points="188.0,150.0 177.6,154.1 178.5,144.2" fill="#6b7280"/>
+<rect x="190" y="125" width="70" height="50" fill="#dbeafe" stroke="#1f2937" stroke-width="1"/>
+<text x="225" y="155" font-size="15" fill="#1f2937" text-anchor="middle">key 2</text>
+<text x="300" y="155" font-size="14" fill="#1f2937" text-anchor="middle">score 0</text>
+<line x1="335" y1="150" x2="368" y2="150" stroke="#6b7280" stroke-width="1.5"/><polygon points="368.0,150.0 358.0,155.0 358.0,145.0" fill="#6b7280"/>
+<rect x="372" y="138" width="90" height="24" fill="#e5e7eb" stroke="#e5e7eb" stroke-width="1"/>
+<rect x="372" y="138" width="10.2776" height="24" fill="#c2410c" stroke="#c2410c" stroke-width="1"/>
+<text x="417" y="177" font-size="13" fill="#1f2937" text-anchor="middle">0.11</text>
+<text x="484" y="155" font-size="16" fill="#1f2937" text-anchor="middle">x</text>
+<rect x="505" y="125" width="80" height="50" fill="#dbeafe" stroke="#1f2937" stroke-width="1"/>
+<text x="545" y="155" font-size="15" fill="#1f2937" text-anchor="middle">value 2</text>
+<line x1="585" y1="150" x2="638" y2="145" stroke="#6b7280" stroke-width="1.5"/><polygon points="638.0,145.0 628.5,150.9 627.6,141.0" fill="#6b7280"/>
+<line x1="130" y1="145" x2="188" y2="225" stroke="#6b7280" stroke-width="1.5"/><polygon points="188.0,225.0 178.1,219.8 186.2,214.0" fill="#6b7280"/>
+<rect x="190" y="200" width="70" height="50" fill="#dbeafe" stroke="#1f2937" stroke-width="1"/>
+<text x="225" y="230" font-size="15" fill="#1f2937" text-anchor="middle">key 3</text>
+<text x="300" y="230" font-size="14" fill="#1f2937" text-anchor="middle">score -1</text>
+<line x1="335" y1="225" x2="368" y2="225" stroke="#6b7280" stroke-width="1.5"/><polygon points="368.0,225.0 358.0,230.0 358.0,220.0" fill="#6b7280"/>
+<rect x="372" y="213" width="90" height="24" fill="#e5e7eb" stroke="#e5e7eb" stroke-width="1"/>
+<rect x="372" y="213" width="3.78091" height="24" fill="#c2410c" stroke="#c2410c" stroke-width="1"/>
+<text x="417" y="252" font-size="13" fill="#1f2937" text-anchor="middle">0.04</text>
+<text x="484" y="230" font-size="16" fill="#1f2937" text-anchor="middle">x</text>
+<rect x="505" y="200" width="80" height="50" fill="#dbeafe" stroke="#1f2937" stroke-width="1"/>
+<text x="545" y="230" font-size="15" fill="#1f2937" text-anchor="middle">value 3</text>
+<line x1="585" y1="225" x2="638" y2="145" stroke="#6b7280" stroke-width="1.5"/><polygon points="638.0,145.0 636.6,156.1 628.3,150.6" fill="#6b7280"/>
+</svg>
