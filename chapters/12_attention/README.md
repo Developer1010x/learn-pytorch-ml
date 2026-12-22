@@ -115,8 +115,8 @@ print("right, sum per query:", right.sum(dim=1))
 Output:
 
 ```text
-wrong, sum per query: tensor([1.27, 1.73])
-right, sum per query: tensor([1.00, 1.00])
+wrong, sum per query: tensor([1.2689, 1.7311])
+right, sum per query: tensor([1.0000, 1.0000])
 ```
 
 Check that the weights of each query add up to 1.
@@ -193,13 +193,21 @@ def train(mixer, steps=600):
 
 
 train(Mean)
-model = train(Attention)
 ```
 
 Output:
 
 ```text
 Mean       loss 1.22  accuracy 0.35
+```
+
+```python
+model = train(Attention)
+```
+
+Output:
+
+```text
 Attention  loss 0.00  accuracy 1.00
 ```
 
@@ -269,10 +277,10 @@ tensor([[1, 0, 0, 0],
         [1, 1, 0, 0],
         [1, 1, 1, 0],
         [1, 1, 1, 1]], dtype=torch.int32)
-tensor([[1.00, 0.00, 0.00, 0.00],
-        [0.50, 0.50, 0.00, 0.00],
-        [0.33, 0.33, 0.33, 0.00],
-        [0.25, 0.25, 0.25, 0.25]])
+tensor([[1.0000, 0.0000, 0.0000, 0.0000],
+        [0.5000, 0.5000, 0.0000, 0.0000],
+        [0.3333, 0.3333, 0.3333, 0.0000],
+        [0.2500, 0.2500, 0.2500, 0.2500]])
 ```
 
 With this mask and more layers you have the core of a GPT model.

@@ -172,6 +172,8 @@ def train(mixer, steps=600):
 
 
 train(Mean)
+
+# %% tags=["loose"]
 model = train(Attention)
 
 # %% [markdown]

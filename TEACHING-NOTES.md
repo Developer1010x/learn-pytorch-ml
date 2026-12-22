@@ -17,7 +17,7 @@ know the format can run the cells.
 
 **Why a tolerance?** Floating-point results differ a little between processors and library
 versions. Text and whole numbers must match exactly. Decimal numbers may differ by 5% or 0.02.
-Four cells are marked `loose`, because their output is random or can really be different on
+A few cells are marked `loose`, because their output is random or can really be different on
 another machine: only the number of lines is compared. The price: a change inside the tolerance is
 not noticed.
 
